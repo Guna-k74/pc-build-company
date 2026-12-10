@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#192338"/>
+      <stop offset="55%" stop-color="#0C101C"/>
+      <stop offset="100%" stop-color="#070910"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#00E3FD" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#0066FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0066FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shroud" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D3342"/>
+      <stop offset="45%" stop-color="#181C26"/>
+      <stop offset="100%" stop-color="#0F1219"/>
+    </linearGradient>
+    <linearGradient id="trim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B8498"/>
+      <stop offset="50%" stop-color="#D4DCE8"/>
+      <stop offset="100%" stop-color="#586175"/>
+    </linearGradient>
+    <linearGradient id="fanHub" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#353B4B"/>
+      <stop offset="100%" stop-color="#141821"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-20%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="28" stdDeviation="22" flood-color="#000000" flood-opacity="0.88"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="300" rx="340" ry="180" fill="url(#glow)"/>
+  <ellipse cx="400" cy="455" rx="295" ry="34" fill="#000000" opacity="0.55"/>
+
+  <g transform="translate(400, 300) rotate(-6)" filter="url(#shadow)">
+    <!-- PCIe Gold Connector Edge -->
+    <rect x="-250" y="96" width="160" height="16" rx="2" fill="#C9A243"/>
+    <rect x="-240" y="96" width="140" height="6" fill="#0F131D"/>
+
+    <!-- IO Bracket -->
+    <rect x="-320" y="-102" width="18" height="202" rx="3" fill="url(#trim)"/>
+    <rect x="-332" y="-108" width="22" height="10" rx="2" fill="#9AA4B8"/>
+
+    <!-- Main Shroud Body -->
+    <rect x="-304" y="-98" width="612" height="196" rx="14" fill="url(#shroud)" stroke="#42495E" stroke-width="2.5"/>
+
+    <!-- Fin Array Top/Bottom Vents -->
+    <g stroke="#2C3242" stroke-width="2" opacity="0.7">
+      <line x1="-260" y1="-94" x2="270" y2="-94"/>
+      <line x1="-260" y1="94" x2="270" y2="94"/>
+    </g>
+
+    <!-- Brushed Metallic Diagonal X-Frame Accent -->
+    <path d="M -290,-82 L -190,-82 L -165,-94 L 165,-94 L 190,-82 L 290,-82 L 296,-64 L 296,64 L 290,82 L 190,82 L 165,94 L -165,94 L -190,82 L -290,82 L -296,64 L -296,-64 Z"
+          fill="none" stroke="url(#trim)" stroke-width="2" stroke-opacity="0.65"/>
+
+    <!-- Glowing Cyan/Blue Light Strip -->
+    <rect x="-150" y="-95" width="300" height="4" rx="2" fill="#00E3FD"/>
+    <rect x="-150" y="91" width="300" height="4" rx="2" fill="#0066FF"/>
+
+    <!-- 3x Axial Cooling Fans -->
+    <g transform="translate(-195, 0)">
+      <circle r="76" fill="#0B0E16" stroke="#3D4559" stroke-width="3"/>
+      <circle r="72" fill="none" stroke="#00E3FD" stroke-opacity="0.35" stroke-width="1.5"/>
+      <g fill="#222836" stroke="#3C4457" stroke-width="1">
+        <path d="M0,0 C18,-48 54,-46 66,-10 C42,-8 22,0 0,0 Z"/>
+        <path d="M0,0 C48,-18 62,16 38,52 C22,34 10,16 0,0 Z"/>
+        <path d="M0,0 C34,42 0,68 -40,50 C-26,32 -14,16 0,0 Z"/>
+        <path d="M0,0 C-36,36 -66,10 -58,-30 C-36,-20 -18,-10 0,0 Z"/>
+        <path d="M0,0 C-48,-24 -22,-64 18,-62 C12,-38 6,-18 0,0 Z"/>
+      </g>
+      <circle r="22" fill="url(#fanHub)" stroke="#00E3FD" stroke-width="1.5"/>
+      <circle r="8" fill="#00E3FD" fill-opacity="0.8"/>
+    </g>
+
+    <g transform="translate(0, 0)">
+      <circle r="76" fill="#0B0E16" stroke="#3D4559" stroke-width="3"/>
+      <circle r="72" fill="none" stroke="#0066FF" stroke-opacity="0.45" stroke-width="1.5"/>
+      <g fill="#222836" stroke="#3C4457" stroke-width="1" transform="rotate(24)">
+        <path d="M0,0 C18,-48 54,-46 66,-10 C42,-8 22,0 0,0 Z"/>
+        <path d="M0,0 C48,-18 62,16 38,52 C22,34 10,16 0,0 Z"/>
+        <path d="M0,0 C34,42 0,68 -40,50 C-26,32 -14,16 0,0 Z"/>
+        <path d="M0,0 C-36,36 -66,10 -58,-30 C-36,-20 -18,-10 0,0 Z"/>
+        <path d="M0,0 C-48,-24 -22,-64 18,-62 C12,-38 6,-18 0,0 Z"/>
+      </g>
+      <circle r="22" fill="url(#fanHub)" stroke="#0066FF" stroke-width="1.5"/>
+      <circle r="8" fill="#00E3FD" fill-opacity="0.9"/>
+    </g>
+
+    <g transform="translate(195, 0)">
+      <circle r="76" fill="#0B0E16" stroke="#3D4559" stroke-width="3"/>
+      <circle r="72" fill="none" stroke="#00E3FD" stroke-opacity="0.35" stroke-width="1.5"/>
+      <g fill="#222836" stroke="#3C4457" stroke-width="1" transform="rotate(48)">
+        <path d="M0,0 C18,-48 54,-46 66,-10 C42,-8 22,0 0,0 Z"/>
+        <path d="M0,0 C48,-18 62,16 38,52 C22,34 10,16 0,0 Z"/>
+        <path d="M0,0 C34,42 0,68 -40,50 C-26,32 -14,16 0,0 Z"/>
+        <path d="M0,0 C-36,36 -66,10 -58,-30 C-36,-20 -18,-10 0,0 Z"/>
+        <path d="M0,0 C-48,-24 -22,-64 18,-62 C12,-38 6,-18 0,0 Z"/>
+      </g>
+      <circle r="22" fill="url(#fanHub)" stroke="#00E3FD" stroke-width="1.5"/>
+      <circle r="8" fill="#00E3FD" fill-opacity="0.8"/>
+    </g>
+  </g>
+</svg>
